@@ -1,6 +1,8 @@
 Pull requests into `master` branch must be squashed on commit.  
 
 ## Commits
+Commit messages for development branches can be structured however you like.
+
 **ALL** commits to master branch should follow the [AngularJS Git Commit Message Conventions](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit?pref=2&pli=1#heading=h.uyo6cb12dt6w).
 
 ### TLDR: 
