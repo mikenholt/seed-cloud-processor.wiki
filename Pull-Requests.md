@@ -22,7 +22,7 @@ Commit messages in `master` should be structured like this:
  - **chore**: Changes to the build process or auxiliary tools/libraries/documentation
 
 #### `scope`
-The section of the codebase that the commit touched.  Use '*' if a commit touches many parts or is harder to define a specific section. 
+The section of the codebase that the commit touched.  Use '*' if a commit touches many parts or is hard to define a specific section. 
 
 #### `message`
 Short description of the change. 
